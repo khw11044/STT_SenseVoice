@@ -1,0 +1,17 @@
+# PyTorch (CUDA 11.8 버전 - 필요시 버전 변경)
+# pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu118
+
+# Core dependencies
+numpy
+scipy
+sounddevice
+
+# FunASR (SenseVoice)
+funasr
+
+# Optional: WebRTC VAD 사용시
+webrtcvad
+
+# Optional: ONNX Runtime (Silero VAD ONNX 사용시)
+onnxruntime
+onnxruntime-gpu  # GPU 사용시
